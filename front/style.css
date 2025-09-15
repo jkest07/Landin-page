@@ -1,0 +1,86 @@
+
+
+.hero-video {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background-color: black;
+}
+
+.bg-video {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 0 1rem;
+
+}
+
+h1 {
+    font-family: "Bungee Inline", sans-serif;
+    font-weight: 800;
+}
+
+h2 {
+    font-family: "Bungge Inline", sans-serif;
+    font-weight: 200;
+}
+
+section {
+    padding: 80px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: white;
+    text-align: center;
+    font-family: "Bungee Inline", sans-serif;
+
+}
+
+.card-body {
+    background-color: rgb(43, 42, 42);
+}
+
+.navlink:hover {
+    color: white;
+}
+
+.cardReseña {
+    background-color: rgb(43, 42, 42);
+}
+
+.cardReseña img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.segundocard {
+    background-color: #414242;
+
+
+}
+
+.segundocard img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
